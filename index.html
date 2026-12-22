@@ -11,7 +11,7 @@
   :root { color-scheme: dark; }
   body {
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    background:#111114 !important;
+    background:#1c1c22 !important;
     color:#f2f2f2;
     display:flex;
     flex-direction:column;
@@ -45,7 +45,7 @@
   input[type=text], input[type=password] {
     width:100%;
     padding:15px 12px;
-    background:#1c1c22;
+    background:#25252c;
     border:1px solid #3a3a44;
     border-radius:3px;
     font-size:16px;
@@ -55,13 +55,13 @@
   }
   input:focus {
     outline:none;
-    border-color:#a94fd0;
-    box-shadow:0 0 0 2px rgba(169,79,208,.22);
+    border-color:#3aaa6a;
+    box-shadow:0 0 0 2px rgba(58,170,106,.22);
   }
   button.log-in {
     width:100%;
     padding:15px;
-    background:#8e2fc0;
+    background:#3aaa6a;
     color:#fff;
     border:none;
     border-radius:4px;
@@ -84,6 +84,13 @@
   }
   .trouble { margin-top:20px; text-align:center; font-size:15px; }
   .trouble a { color:#c98ae6; text-decoration:none; }
+  .footer-links {
+    text-align:center;
+    font-size:13px;
+    color:#8a8a94;
+    padding:16px 0 6px;
+  }
+  .footer-links a { color:#8a8a94; text-decoration:none; }
   .hidden { display:none; }
 
   /* Auth screen — grey panel covers bottom half only */
@@ -147,6 +154,7 @@
       <a class="cancel" href="#">Cancel</a>
     </form>
     <div class="trouble"><a href="#">Trouble logging in?</a></div>
+    <div class="footer-links"><a href="#">Terms</a> | <a href="#">Help</a></div>
   </div>
 
   <div id="step2" class="hidden">
