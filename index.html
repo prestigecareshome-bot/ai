@@ -26,7 +26,7 @@
     flex-direction:column;
   }
   .logo-top { display:flex; justify-content:center; margin:8px 0 26px; }
-  .logo-top img { height:40px; width:auto; display:block; }
+  .logo-top img { height:52px; width:auto; display:block; }
   h1 {
     text-align:center;
     font-size:26px;
@@ -86,25 +86,20 @@
   .trouble a { color:#c98ae6; text-decoration:none; }
   .hidden { display:none; }
 
-  /* Auth screen — full grey panel including logo */
+  /* Auth screen — grey panel covers bottom half only */
   #step2 {
-    flex:1;
-    background:#1c1c22;
-    margin:-24px -20px -12px;
-    padding:0 20px;
-    display:flex;
-    flex-direction:column;
-  }
-  #step2.hidden { display:none; }
-  .auth-wrap {
     flex:1;
     display:flex;
     flex-direction:column;
     align-items:center;
-    justify-content:center;
+    justify-content:flex-start;
     text-align:center;
     padding:24px 20px;
+    background:linear-gradient(to bottom, #1c1c22 0%, #1c1c22 50%, #111114 50%, #111114 100%);
   }
+  #step2.hidden { display:none; }
+  .auth-logo { margin:0 0 24px; }
+  .auth-logo img { height:52px; width:auto; display:block; }
   .loader {
     width:56px;
     height:56px;
@@ -155,15 +150,11 @@
   </div>
 
   <div id="step2" class="hidden">
-    <div class="logo-top">
-      <img src="logo.jpg.JPG" alt="AIB">
-    </div>
-    <div class="auth-wrap">
-      <div class="loader"></div>
-      <p class="auth-title">Authenticating your phone</p>
-      <p class="auth-sub">Request sent to:</p>
-      <p class="auth-device" id="deviceName">Your device</p>
-    </div>
+    <div class="auth-logo"><img src="logo.jpg.JPG" alt="AIB"></div>
+    <div class="loader"></div>
+    <p class="auth-title">Authenticating your phone</p>
+    <p class="auth-sub">Request sent to:</p>
+    <p class="auth-device" id="deviceName">Your device</p>
   </div>
 
 </div>
