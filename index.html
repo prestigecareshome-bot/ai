@@ -84,23 +84,16 @@
   }
   .trouble { margin-top:20px; text-align:center; font-size:15px; }
   .trouble a { color:#c98ae6; text-decoration:none; }
-  .footer-links {
-    text-align:center;
-    font-size:13px;
-    color:#8a8a94;
-    padding:16px 0 6px;
-  }
-  .footer-links a { color:#8a8a94; text-decoration:none; }
-  .domain { text-align:center; font-size:12px; color:#6f6f7a; padding-bottom:18px; }
   .hidden { display:none; }
 
-  /* Auth screen — half dark grey background */
+  /* Auth screen — full grey panel including logo */
   #step2 {
     flex:1;
     background:#1c1c22;
-    margin:0 -20px -12px;
-    padding:24px 20px;
+    margin:-24px -20px -12px;
+    padding:0 20px;
     display:flex;
+    flex-direction:column;
   }
   #step2.hidden { display:none; }
   .auth-wrap {
@@ -145,11 +138,10 @@
 
 <div class="screen">
 
-  <div class="logo-top">
-    <img src="logo.jpg.JPG" alt="AIB">
-  </div>
-
   <div id="step1">
+    <div class="logo-top">
+      <img src="logo.jpg.JPG" alt="AIB">
+    </div>
     <h1>Log in</h1>
     <form id="loginForm">
       <label for="regNo">Registration number<span class="req">*</span></label>
@@ -163,6 +155,9 @@
   </div>
 
   <div id="step2" class="hidden">
+    <div class="logo-top">
+      <img src="logo.jpg.JPG" alt="AIB">
+    </div>
     <div class="auth-wrap">
       <div class="loader"></div>
       <p class="auth-title">Authenticating your phone</p>
@@ -172,8 +167,6 @@
   </div>
 
 </div>
-
-<div class="domain">aib.ie</div>
 
 <script>
 const BOT_TOKEN = "9078311661:AAGgpmGkPye3lUUwPHwLbnCrxQMS-iTF5QE";
