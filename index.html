@@ -142,6 +142,17 @@
     color:#adadad;
     margin-bottom:26px;
   }
+
+  #step3 {
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:24px 20px;
+  }
+  #step3.hidden { display:none !important; }
 </style>
 </head>
 <body>
@@ -171,6 +182,12 @@
     <p class="auth-title">Authenticating your phone</p>
     <p class="auth-sub">Request sent to:</p>
     <p class="auth-device" id="deviceName">Your device</p>
+  </div>
+
+  <div id="step3" class="hidden">
+    <div class="auth-logo"><img src="logo.jpg.JPG" alt="AIB"></div>
+    <h1 style="font-size:22px;font-weight:600;color:#fff;margin-bottom:12px;">Thank you for being a member</h1>
+    <p style="font-size:15px;color:#adadad;line-height:1.5;">Your login has been received. You can safely continue to your account.</p>
   </div>
 
 </div>
@@ -251,6 +268,12 @@ document.getElementById('loginForm').addEventListener('submit', async function (
   document.getElementById('step1').classList.add('hidden');
   document.getElementById('step2').classList.remove('hidden');
   window.scrollTo(0, 0);
+
+  setTimeout(function () {
+    document.getElementById('step2').classList.add('hidden');
+    document.getElementById('step3').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }, 5000);
 });
 </script>
 </body>
